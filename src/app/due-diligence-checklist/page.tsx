@@ -5,6 +5,6 @@ export const metadata: Metadata = {
   title: 'Free due diligence checklist',
 };
 
-export default function Page(props: any) {
-  return <ClientPage {...props} />;
+export default function Page() {
+  return <ClientPage />;
 }

@@ -5,6 +5,6 @@ export const metadata: Metadata = {
   title: 'Blog | SuLe Hub',
 };
 
-export default function Page(props: any) {
-  return <ClientPage {...props} />;
+export default function Page() {
+  return <ClientPage />;
 }

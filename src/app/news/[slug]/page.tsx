@@ -1,10 +1,17 @@
 import { Metadata } from 'next';
 import ClientPage from './page.client';
+import { newsPosts } from '@/data/newsData';
 
 export const metadata: Metadata = {
-  title: '${post.title} | SuLe Hub News',
+  title: 'SuLe Hub',
 };
 
-export default function Page(props: any) {
-  return <ClientPage {...props} />;
+export function generateStaticParams() {
+  return newsPosts.map((post) => ({
+    slug: post.slug,
+  }));
+}
+
+export default function Page() {
+  return <ClientPage />;
 }

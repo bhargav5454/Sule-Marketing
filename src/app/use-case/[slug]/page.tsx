@@ -5,6 +5,18 @@ export const metadata: Metadata = {
   title: '${formatTitle((useCase as string) || ',
 };
 
-export default function Page(props: any) {
-  return <ClientPage {...props} />;
+
+export function generateStaticParams() {
+  return [
+    { slug: 'startup' },
+    { slug: 'enterprise' },
+    { slug: 'law-firm' },
+    { slug: 'partnership-setup' },
+    { slug: 'contract-reviews' },
+    { slug: 'employment-law' }
+  ];
+}
+
+export default function Page() {
+  return <ClientPage />;
 }
